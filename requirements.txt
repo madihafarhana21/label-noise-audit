@@ -1,0 +1,18 @@
+# Core numeric + data handling
+numpy>=1.26
+pandas>=2.1
+
+# Classical ML models and evaluation (logistic regression, cross-validation, metrics)
+scikit-learn>=1.4
+
+# Gradient-boosted trees: usually the strongest baseline on tabular data
+xgboost>=2.0
+
+# Confident learning: finds likely label errors from model probabilities
+cleanlab>=2.6
+
+# Plotting
+matplotlib>=3.8
+
+# Notebooks for exploration
+jupyterlab>=4.0
