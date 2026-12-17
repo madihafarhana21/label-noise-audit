@@ -1,6 +1,6 @@
 # How Dirty Are Popular Datasets, and Does It Matter?
 
-> **Status:** Step 1 of 8 (setup + concepts). The headline finding goes here once we have one.
+> **Status:** Step 2 of 8 (data loading + EDA). The headline finding goes here once we have one.
 
 ## Research question
 
@@ -12,8 +12,8 @@
 
 | Step | What we do | What you learn | Notes |
 |---|---|---|---|
-| **1** | Project setup + concept primer | Label noise theory, confident learning, reproducible environments | `docs/01_concepts.md` |
-| 2 | Load a dataset + exploratory analysis | EDA, class imbalance, train/test splits, data leakage | |
+| 1 | Project setup + concept primer | Label noise theory, confident learning, reproducible environments | `docs/01_concepts.md` |
+| **2** | Load a dataset + exploratory analysis | EDA, class imbalance, missingness, train/test splits, data leakage | `docs/02_concepts.md`, `notebooks/02_eda.ipynb` |
 | 3 | Baseline models with cross-validation | Bias/variance, why baselines matter, CV vs a single split, metrics | |
 | 4 | Out-of-sample probabilities + run cleanlab | Why *out-of-sample* matters, the confident joint, ranking label issues | |
 | 5 | Manually review flagged examples | Precision of an error detector, annotation guidelines, honest evaluation | |
@@ -30,6 +30,7 @@ label-noise-audit/
 ├── docs/              ← concept notes, one per step (your learning journal)
 ├── src/               ← reusable Python code (functions, not notebooks)
 ├── notebooks/         ← exploration and visual checks (added in Step 2)
+├── splits/            ← saved train/test split (committed: it defines the test set)
 ├── data/              ← raw/processed data (git-ignored, re-downloadable)
 └── results/           ← figures and metric tables that go in the writeup
 ```
